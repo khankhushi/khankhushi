@@ -5,7 +5,7 @@
 
 I work on customer data: taking millions of records from different systems and figuring out which ones are the same person. At Deloitte, I've helped unify ~1-2M patient and customer records into single profiles for Fortune 500 clients.
 
-Now going deeper into Databricks, Snowflake and dbt, and building in public.
+Now going deeper into Databricks, Snowflake and dbt.
 
 ```
 stack    : python, sql, salesforce data cloud, sfmc
